@@ -1,6 +1,6 @@
 ## Introduction
 
-PathfinderAI is a C# library with a programmatic approach to graph-based operations. Allowing the user to create and traverse graphs with their user-defined data points (nodes), the user just has to worry about specifying fields/properties for the nodes and the library takes care of the rest!
+PathfinderAI is a C# library with a programmatic approach to graph-based operations. Allowing the user to quickly create and traverse graphs with their user-defined data points (nodes).
 
 ## Why?
 
@@ -22,14 +22,17 @@ Adding data to the graph can be done in various ways:
 
 <br>
 
-The data in the json file has to be an array of objects while the attributes of the data are all user-defined. An example json file can be found under the JSON Data tab.
-<br>Reading from a .json file example:
+Reading from a .json file:
+
 ``` C#
-string graphDataPath = Path.Combine(Directory.GetParent(Directory.GetCurrentDirectory()).Parent.FullName, "GraphData.json");
+string graphDataPath = "YourPath/GraphData.json";
+
 Graph.ReadFromJson(graphDataPath);
 ```
 
-Adding data programmatically example:
+Adding data programmatically:
 ``` C#
-Programmatically example...
+var sarajevo = new Airport() { City = "Sarajevo", Country = "BiH" };
+
+Graph.AddNode(sarajevo);
 ```
