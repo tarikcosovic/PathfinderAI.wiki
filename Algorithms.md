@@ -1,8 +1,10 @@
-Supported Algorithms
+## Overview
 
-# Breadth-first Search
+Using different algorithms can and will give different results, the recommended algorithm for all operations is Djikstra.
 
-# Depth-first Search
+## Breadth-First Search
 
-# Djikstra
+## Depth-First Search
+
+## Djikstra
 
