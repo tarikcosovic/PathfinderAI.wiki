@@ -9,7 +9,9 @@ PathfinderAI is a C# library with a programmatic approach to graph-based operati
 
 Unlike other .Net libraries PathfinderAI allows the user to quickly create graphs with their **user-defined data points** (nodes).
 
-Quick graph creation and traversal
+Lightweight and does not have any memory or performance hits.
+
+Quick graph creation and traversal:
 
 ``` C# 
 
