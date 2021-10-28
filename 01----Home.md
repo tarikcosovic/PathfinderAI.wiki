@@ -1,3 +1,5 @@
+> Maintaining good quality documentation is a priority for PathfinderAI. If you find missing or inaccurate content, or if you'd like to extend the wiki with a topic or tutorial, please let me know via the issue tracker.
+
 ## Introduction
 
 PathfinderAI is a C# library with a programmatic approach to graph-based operations. Allowing the user to quickly create and traverse graphs with their user-defined data points (nodes).
