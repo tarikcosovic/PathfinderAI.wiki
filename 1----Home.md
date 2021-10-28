@@ -7,4 +7,26 @@ PathfinderAI is a C# library with a programmatic approach to graph-based operati
 
 ## Why PathfinderAI?
 
-Unlike other .Net libraries PathfinderAI allows the user to quickly create and traverse graphs with their **user-defined data points** (nodes).
+Unlike other .Net libraries PathfinderAI allows the user to quickly create graphs with their **user-defined data points** (nodes).
+
+Quick graph creation and traversal
+
+``` C# 
+
+var Graph = new Graph<Airport>();
+
+string graphDataPath = Path.Combine(Directory.GetParent(Directory.GetCurrentDirectory()).Parent.FullName, "GraphData.json");
+
+Graph.ReadFromJson(graphDataPath);
+
+var sarajevo = Graph.GetNode(x => x.City == "Sarajevo");
+var belgrade = Graph.GetNode(x => x.City == "Belgrade");
+var zagreb = Graph.GetNode(x => x.City == "Zagreb");
+var rome = Graph.GetNode(x => x.City == "Rome");
+
+zagreb.AddNeighbor(rome, 44);
+sarajevo.AddNeighbor(zagreb, 25).AddNeighborReverse(belgrade, 23);
+
+var path = Graph.GetShortestPath(belgrade, rome, EnumHelper.Algorithms.DepthFirstSearch);
+
+```
