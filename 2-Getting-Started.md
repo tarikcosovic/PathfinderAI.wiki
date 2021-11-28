@@ -14,7 +14,8 @@ $ dotnet add package PathfinderAI
 
 ## Initialization
 
-The graph takes a generic user-defined type which will define the properties of the node.
+The graph takes a generic user-defined type which will define the properties of the node.<br><br>
+_The user-defined type **must** inherit the Node type._
 
 ``` C#
 public class Airport : Node
