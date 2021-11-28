@@ -1,6 +1,6 @@
 ## Overview
 
-This section will explain how the json file should be structured in order for the library to properly read user data.
+This section will explain how the json file should be structured in order for the library to properly read user-defined data.
 
 
 ## Structure
