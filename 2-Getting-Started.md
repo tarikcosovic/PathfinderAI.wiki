@@ -58,7 +58,8 @@ Graph.AddNode(sarajevo);
 
 ## Read data
 
-Reading graph data can be achieved using the [[GetNode()|3-Algorithms]] method.<br>
+Reading graph data can be achieved using the [[GetNode()|3-Algorithms]] method.<br><br>
+
 Both approaches have their benefits, the lambda expressions require you to specify the field, but are generally faster. While the reflection method will be slower, but does not require specifying a field, it will search all of the fields for a match with the provided value.
 
 The method has two overrides, the parameters are:
