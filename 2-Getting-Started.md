@@ -56,7 +56,7 @@ var sarajevo = new Airport() { City = "Sarajevo", Country = "BiH" };
 Graph.AddNode(sarajevo);
 ```
 
-## Read data
+## Get data
 
 Reading graph data can be achieved using the [[GetNode()|3-Algorithms]] method.<br>
 
