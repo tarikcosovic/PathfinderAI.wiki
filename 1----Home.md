@@ -8,19 +8,28 @@ PathfinderAI is a generic and configurable library, the generic part is defined 
 
 ## Why PathfinderAI?
 
-Unlike other .Net libraries PathfinderAI allows the user to quickly create graphs with their **user-defined data points** (nodes).
+Unlike other .Net libraries PathfinderAI allows the user to quickly create graphs with their **user-defined data points** (nodes)
+<br> <br> Library features:
 
-Lightweight and does not have any memory or performance hits.
 
+* Configurable Graph Operations
+
+* Generic User-Defined Nodes
+
+* Facilitated Node Creation and Mapping
+
+* Lightweight and Does Not Have Any Memory or Performance Hits
+
+<br>
 Quick graph creation and traversal:
+<br><br>
+
 
 ``` C# 
 
 var Graph = new Graph<Airport>();
 
-string graphDataPath = Path.Combine(Directory.GetParent(Directory.GetCurrentDirectory()).Parent.FullName, "GraphData.json");
-
-Graph.ReadFromJson(graphDataPath);
+Graph.ReadFromJson("...");
 
 var sarajevo = Graph.GetNode(x => x.City == "Sarajevo");
 var belgrade = Graph.GetNode(x => x.City == "Belgrade");
