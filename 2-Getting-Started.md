@@ -1,3 +1,7 @@
+## Installing from NuGet
+
+The supported platforms are .NET/.NET Core, .NET Framework 4.8+.
+
 ## Initialization
 
 The graph takes a generic user-defined type which will define the properties of the node.
