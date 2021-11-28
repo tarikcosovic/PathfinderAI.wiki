@@ -35,7 +35,7 @@ Graph = new Graph<Airport>();
 
 ## Add data
 
-Adding data to the graph can be done in various ways:
+Adding data to the graph can be done in two ways:
 * Programmatically
 * Reading from a .json file
 
