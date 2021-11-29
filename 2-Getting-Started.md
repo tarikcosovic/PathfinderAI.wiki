@@ -81,3 +81,31 @@ Attribute Parameter via Reflection:
 
 var sarajevo = Graph.GetNode("Sarajevo");
 ```
+
+## Traverse graph
+
+Traversing the graph is done through three main methods:
+* [[HasPath()|3-Algorithms]]
+* [[GetShortestPath()|3-Algorithms]]
+* [[GetAllPaths()|3-Algorithms]]
+
+ [[GetNode()|3-Algorithms]] method.<br>
+
+
+Both approaches have their benefits, the lambda expressions require you to specify the field, but are generally faster. While the reflection method will be slower, but does not require specifying a field, it will search all of the fields for a match with the provided value.
+<br><br>
+Lambda Expression:
+<br>
+
+``` C#
+
+var sarajevo = Graph.GetNode(x => x.City == "Sarajevo");
+```
+<br>
+Attribute Parameter via Reflection:
+<br><br>
+
+``` C#
+
+var sarajevo = Graph.GetNode("Sarajevo");
+```
