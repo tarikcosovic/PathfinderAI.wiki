@@ -21,7 +21,7 @@ Unlike other .Net libraries PathfinderAI allows the user to quickly create graph
 * Lightweight and Does Not Have Any Memory or Performance Hits
 
 <br>
-Quick graph creation and traversal:
+Example of a quick graph creation and traversal:
 <br><br>
 
 
