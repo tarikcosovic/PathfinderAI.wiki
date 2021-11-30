@@ -46,6 +46,8 @@ public class Path<T> where T : Node
 * **ToString(Expression<Func<T, R>> expression)** - Returns a _string_ of the path based on the expression.
 <br><br>
 
+***
+
 ### _Node_
 
 The node type is the base type that we use to represent a node in our graph.
@@ -71,6 +73,10 @@ public class Node
 * **bool HasNeighbor(Node neighbor)** - Returns _true_ if the _Node_ is neighboors with the specified node else returns _false_
 * **Dictionary<Node, double> GetNeighbors()** - Returns the collection of _Node_ and their path weights of type _double_
 <br><br>
+
+
+***
+
 ### _Graph_
 
 The graph type is used to represent the graph and its' core operations.
