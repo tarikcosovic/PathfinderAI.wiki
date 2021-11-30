@@ -101,7 +101,7 @@ bool hasPath = Graph.HasPath(sarajevo, moscow);
 ```
 <br><br>
 The **GetShortestPath()** method can be used to get an existing path between two nodes in a graph. 
-<br>It takes two mandatory and one optional parameter(_Node_ start, _Node_ target, _EnumHelper.Algorithms_ algorithm) and returns an existing path otherwise returns _null_.
+<br>It takes two mandatory and one optional parameter(_Node_ start, _Node_ target, _EnumHelper.Algorithms_ algorithm) and returns an existing path otherwise returns _null_
 <br>
 
 ``` C#
@@ -110,7 +110,7 @@ var path = Graph.GetShortestPath(sarajevo, moscow, EnumHelper.Algorithms.Djikstr
 
 <br><br>
 The **GetAllPaths()** method can be used to get all paths from start node to existing nodes in the graph.
-<br>It takes two mandatory and one optional parameter(_Node_ start, _Node_ target, _EnumHelper.Algorithms_ algorithm) and returns a collection of existing paths or _null_.
+<br>It takes two mandatory and one optional parameter(_Node_ start, _Node_ target, _EnumHelper.Algorithms_ algorithm) and returns a collection of existing paths or _null_
 <br>
 
 ``` C#
