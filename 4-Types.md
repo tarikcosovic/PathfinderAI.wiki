@@ -1,7 +1,6 @@
 ## User-Defined Types
 
 The library uses a user-defined type as the data point for the node. In order for the graph to accept the type, it must inherit from the Node type.
-
 _When reading from a .json file, make sure to match the field names of your class with the json objects'_.
 <br>
 
