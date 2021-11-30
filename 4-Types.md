@@ -51,7 +51,7 @@ public class Path<T> where T : Node
 The node type is the base type that we use to represent a node in our graph.
 
 ``` C#
-    public class Node
+public class Node
 {
     public Node AddNeighbor(Node neighbor, double pathWeight);
     public Node AddNeighborReverse(Node neighbor, double pathWeight);
