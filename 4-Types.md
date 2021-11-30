@@ -52,15 +52,15 @@ The node type is the base type that we use to represent a node in our graph.
 
 ``` C#
     public class Node
-    {
-        public Node AddNeighbor(Node neighbor, double pathWeight);
-        public Node AddNeighborReverse(Node neighbor, double pathWeight);
-        public Node AddNeighbors(Dictionary<Node, double> paths);
-        public Node AddNeighborsReverse(Dictionary<Node, double> paths);
-        public Node RemoveNeighbor(Node neighbor);
-        public bool HasNeighbor(Node neighbor);
-        public Dictionary<Node, double> GetNeighbors();
-    }
+{
+    public Node AddNeighbor(Node neighbor, double pathWeight);
+    public Node AddNeighborReverse(Node neighbor, double pathWeight);
+    public Node AddNeighbors(Dictionary<Node, double> paths);
+    public Node AddNeighborsReverse(Dictionary<Node, double> paths);
+    public Node RemoveNeighbor(Node neighbor);
+    public bool HasNeighbor(Node neighbor);
+    public Dictionary<Node, double> GetNeighbors();
+}
 ```
 ### Methods
 * **Node AddNeighbor(Node neighbor, double pathWeight)** - Unidirectionally adds a neighbor _Node_ with the specified path weight of type _double_ 
