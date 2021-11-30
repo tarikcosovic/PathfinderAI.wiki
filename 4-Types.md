@@ -36,13 +36,13 @@ public class Path<T> where T : Node
     public string ToString<R>(Expression<Func<T, R>> expression);
 }
 ```
-### Fields
+#### Fields
 * **Nodes** - Represents a collection of nodes that makes the path positioned respectively
 * **TotalWeight** - Represents the total path weight(distance)
 * **Start**             - Represents the starting node
 * **Target**          - Represents the targeted node
 
-### Methods
+#### Methods
 * **ToString(Expression<Func<T, R>> expression)** - Returns a _string_ of the path based on the expression.
 <br><br>
 
@@ -62,7 +62,7 @@ public class Node
     public Dictionary<Node, double> GetNeighbors();
 }
 ```
-### Methods
+#### Methods
 * **Node AddNeighbor(Node neighbor, double pathWeight)** - Unidirectionally adds a neighbor _Node_ with the specified path weight of type _double_ and returns this _Node_
 * **Node AddNeighborReverse(Node neighbor, double pathWeight)** - **_Bidirectionally_**
 * **Node AddNeighbors(Dictionary<Node, double> paths)** - Unidirectionally adds a dictionary of _Node_ and path weight values of _double_ and returns this _Node_
@@ -94,10 +94,10 @@ public class Graph<T> :IGraph<T> where T : Node
     List<Path<T>> GetAllPaths(T start, T target, EnumHelper.Algorithms algorithm);
 }
 ```
-### Fields
+#### Fields
 * **_vertices** - Represents a collection of nodes that the graph is constructed of
 
-### Methods
+#### Methods
 * **Graph＜T＞ AddNode(T node)** - Adds specified _Node_ to graph and returns _this_ graph
 * **Graph＜T＞ AddNode(List＜T＞ nodes)** - Adds specified list of _Node_ to graph and returns _this_ graph
 * **Graph＜T＞ RemoveNode(T node)** - Removes specified _Node_ from graph and returns _this_ graph
