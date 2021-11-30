@@ -37,7 +37,7 @@ public class Path<T> where T : Node
 }
 ```
 
-* Nodes       - Represents a collection of nodes that makes the path positioned respectively
-* TotalWeight  - Represents the total path weight(distance)
-* Start             - Represents the starting node
-* Target            - Represents the targeted node
+* **Nodes** - Represents a collection of nodes that makes the path positioned respectively
+* **TotalWeight** - Represents the total path weight(distance)
+* **Start**             - Represents the starting node
+* **Target**          - Represents the targeted node
