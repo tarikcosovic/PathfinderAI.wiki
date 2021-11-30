@@ -63,11 +63,11 @@ public class Node
 }
 ```
 ### Methods
-* **Node AddNeighbor(Node neighbor, double pathWeight)** - Unidirectionally adds a neighbor _Node_ with the specified path weight of type _double_ 
+* **Node AddNeighbor(Node neighbor, double pathWeight)** - Unidirectionally adds a neighbor _Node_ with the specified path weight of type _double_ and returns this _Node_
 * **Node AddNeighborReverse(Node neighbor, double pathWeight)** - **_Bidirectionally_**
-* **Node AddNeighbors(Dictionary<Node, double> paths)** - Unidirectionally adds a dictionary of _Node_ and path weight values of _double_ 
+* **Node AddNeighbors(Dictionary<Node, double> paths)** - Unidirectionally adds a dictionary of _Node_ and path weight values of _double_ and returns this _Node_
 * **Node AddNeighborsReverse(Dictionary<Node, double> paths)** - **_Bidirectionally_**
-* **Node RemoveNeighbor(Node neighbor)** - Removes the selected _Node_ from the neighbouring list
+* **Node RemoveNeighbor(Node neighbor)** - Removes the selected _Node_ from the neighbouring list and returns this _Node_
 * **bool HasNeighbor(Node neighbor)** - Returns _true_ if the _Node_ is neighboors with the specified node else returns _false_
 * **Dictionary<Node, double> GetNeighbors()** - Returns the collection of _Node_ and their path weights of type _double_
 
