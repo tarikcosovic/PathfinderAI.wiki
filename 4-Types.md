@@ -98,12 +98,12 @@ public class Graph<T> :IGraph<T> where T : Node
 * **_vertices** - Represents a collection of nodes that the graph is constructed of
 
 ### Methods
-* **Graph<T> AddNode(T node)** - Adds specified _Node_ to graph and returns _this_ graph
-* **Graph<T> AddNode(List<T> nodes)** - Adds specified list of _Node_ to graph and returns _this_ graph
-* **Graph<T> RemoveNode(T node)** - Removes specified _Node_ from graph and returns _this_ graph
-* **T GetNode(Predicate<T> expression)** - Returns a _Node_ from the graph that matches the _expression_ otherwise returns _null_
+* **Graph＜T＞ AddNode(T node)** - Adds specified _Node_ to graph and returns _this_ graph
+* **Graph＜T＞ AddNode(List＜T＞ nodes)** - Adds specified list of _Node_ to graph and returns _this_ graph
+* **Graph＜T＞ RemoveNode(T node)** - Removes specified _Node_ from graph and returns _this_ graph
+* **T GetNode(Predicate＜T＞ expression)** - Returns a _Node_ from the graph that matches the _expression_ otherwise returns _null_
 * **T GetNode(string value)** - Returns a _Node_ from the graph that has a field with the same value as the passed _string_ otherwise returns _null_
 * **bool HasPath(T start, T target, EnumHelper.Algorithms algorithm)** - Returns _true_ if the start and target _Node_ have a path otherwise returns _false_
-* **Path<T> GetShortestPath(T start, T target, EnumHelper.Algorithms algorithm)** - Returns the _Path<T>_ if the start and target _Node_ have a path otherwise returns _null_
-* **List<Path<T>> GetAllPaths(T start, T target, EnumHelper.Algorithms algorithm)** - Returns the collection of _Path<T>_ if the start and target _Node_ have a path otherwise returns _null_
+* **Path＜T＞ GetShortestPath(T start, T target, EnumHelper.Algorithms algorithm)** - Returns the _Path＜T＞_ if the start and target _Node_ have a path otherwise returns _null_
+* **List＜Path＜T＞＞ GetAllPaths(T start, T target, EnumHelper.Algorithms algorithm)** - Returns the collection of _Path＜T＞_ if the start and target _Node_ have a path otherwise returns _null_
 <br><br>
