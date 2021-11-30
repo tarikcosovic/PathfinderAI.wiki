@@ -84,28 +84,25 @@ var sarajevo = Graph.GetNode("Sarajevo");
 
 ## Traverse graph
 
-Traversing the graph is done through three main methods:
-* [[HasPath()|3-Algorithms]]
-* [[GetShortestPath()|3-Algorithms]]
-* [[GetAllPaths()|3-Algorithms]]
-
- [[GetNode()|3-Algorithms]] method.<br>
-
-
-Both approaches have their benefits, the lambda expressions require you to specify the field, but are generally faster. While the reflection method will be slower, but does not require specifying a field, it will search all of the fields for a match with the provided value.
+Traversing the graph can be done via following methods:
+* [[HasPath()|3-Algorithms]] - Returns true if the specified path exists
+* [[GetShortestPath()|3-Algorithms]] - Returns the shortest existing path
+* [[GetAllPaths()|3-Algorithms]] - Returns all existing paths from specified Node
 <br><br>
-Lambda Expression:
+The **HasPath()** method can be used to check if a path exists between two nodes in a graph.<br>It takes two parameters (_Node_ start, _Node_ target) and returns a boolean _true_ or _false_ if the path exists.
 <br>
 
 ``` C#
-
 var sarajevo = Graph.GetNode(x => x.City == "Sarajevo");
+var moscow   = Graph.GetNode(x => x.Name == "The Soyuz Airport");
+
+bool hasPath = Graph.HasPath(sarajevo, moscow);
 ```
-<br>
-Attribute Parameter via Reflection:
 <br><br>
+* The **GetShortestPath()** method can be used to get an existing path between two nodes in a graph. 
+<br>It takes two mandatory and one optional parameter(_Node_ start, _Node_ target, _EnumHelper.Algorithms_ algorithm) and returns an existing path otherwise returns _null_
+<br>
 
 ``` C#
-
-var sarajevo = Graph.GetNode("Sarajevo");
+var path = Graph.GetShortestPath(sarajevo, moscow, EnumHelper.Algorithms.Djikstra);
 ```
