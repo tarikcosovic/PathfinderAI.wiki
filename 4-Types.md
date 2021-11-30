@@ -21,9 +21,7 @@ public class Airport : Node
 
 ## Library Types
 
-The library has several types, each carrying a different payload. More details on types and their fields can be found below:
-
-* ### Path
+### _Path_
 
 The path type is used to return the payload when an existing path has been found.
 
@@ -34,10 +32,42 @@ public class Path<T> where T : Node
     public double TotalWeight { get; internal set; }
     public T Start { get; internal set; }
     public T Target { get; internal set; }
+
+    public string ToString<R>(Expression<Func<T, R>> expression);
 }
 ```
-
+### Fields
 * **Nodes** - Represents a collection of nodes that makes the path positioned respectively
 * **TotalWeight** - Represents the total path weight(distance)
 * **Start**             - Represents the starting node
 * **Target**          - Represents the targeted node
+
+### Methods
+* **ToString(Expression<Func<T, R>> expression)** - Returns a _string_ of the path based on the expression.
+<br><br>
+
+### _Node_
+
+The node type is the base type that we use to represent a node in our graph.
+
+``` C#
+    public class Node
+    {
+        public Node AddNeighbor(Node neighbor, double pathWeight);
+        public Node AddNeighborReverse(Node neighbor, double pathWeight);
+        public Node AddNeighbors(Dictionary<Node, double> paths);
+        public Node AddNeighborsReverse(Dictionary<Node, double> paths);
+        public Node RemoveNeighbor(Node neighbor);
+        public bool HasNeighbor(Node neighbor);
+        public Dictionary<Node, double> GetNeighbors();
+    }
+```
+### Methods
+* **Node AddNeighbor(Node neighbor, double pathWeight)** - Unidirectionally adds a neighbor _Node_ with the specified path weight of type _double_ 
+* **Node AddNeighborReverse(Node neighbor, double pathWeight)** - **_Bidirectionally_**
+* **Node AddNeighbors(Dictionary<Node, double> paths)** - Unidirectionally adds a dictionary of _Node_ and path weight values of _double_ 
+* **Node AddNeighborsReverse(Dictionary<Node, double> paths)** - **_Bidirectionally_**
+* **Node RemoveNeighbor(Node neighbor)** - Removes the selected _Node_ from the neighbouring list
+* **bool HasNeighbor(Node neighbor)** - Returns _true_ if the _Node_ is neighboors with the specified node else returns _false_
+* **Dictionary<Node, double> GetNeighbors()** - Returns the collection of _Node_ and their path weights of type _double_
+
