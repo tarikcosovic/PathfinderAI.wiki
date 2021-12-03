@@ -56,6 +56,24 @@ var sarajevo = new Airport() { City = "Sarajevo", Country = "BiH" };
 Graph.AddNode(sarajevo);
 ```
 
+## Connect Nodes
+
+In order to connect Nodes we can use method chaining on the Node object. 
+<br><br>
+We have two methods for connecting nodes:
+
+* AddNeighbor(_Node_ target, _double_ pathWeight) - **Unidirectional**
+* AddNeighborReverse(_Node_ target, _double_ pathWeight) - **Bidirectional**
+
+``` C#
+var zagreb= Graph.GetNode(x => x.City == "Zagreb");
+var rome = Graph.GetNode(x => x.City == "Rome");
+
+zagreb.AddNeighbor(rome, 44);        //Unidirectional
+        
+zagreb.AddNeighborReverse(rome, 44); //Bidirectional
+```
+
 ## Get data
 
 Reading graph data can be achieved using the [[GetNode()|3-Algorithms]] method.<br>
